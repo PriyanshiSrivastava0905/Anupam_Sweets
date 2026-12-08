@@ -1,0 +1,8 @@
+{
+  "name": "Anupam Sweets — Sector 11, Panchkula",
+  "description": "Pure-vegetarian Indian sweets, Chole Bhature, South Indian dosas, North Indian thalis, and chaat in Sector 11, Panchkula.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
